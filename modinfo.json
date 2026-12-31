@@ -131,7 +131,7 @@
     "dependencies": [
       "GorillaLibrary"
     ],
-    "download_url": "https://github.com/brady55435/MonkeOS/releases/download/v3.0.2/MonkeOS-v3.0.2.zip"
+    "download_url": "https://github.com/brady55435/MonkeOS/releases/download/latest/MonkeOS-v3.0.2.zip"
   },
   {
     "name": "Gorilla Hands",
