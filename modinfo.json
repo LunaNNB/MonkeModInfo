@@ -123,6 +123,17 @@
     "download_url": "https://github.com/NgbatzYT/PizzaDelivery/releases/latest/download/PizzaDelivery.dll"
   },
   {
+    "name": "MonkeOS",
+    "author": "brady55435",
+    "version": "2.2.10",
+    "git_patch": "brady55435/MonkeOS",
+    "group": "Core",
+    "dependencies": [
+      "GorillaLibrary"
+    ],
+    "download_url": "https://github.com/brady55435/MonkeOS/releases/download/v3.0.2/MonkeOS-v3.0.2.zip"
+  },
+  {
     "name": "Gorilla Hands",
     "author": "Crafterbot",
     "version": "1.0.3.1",
