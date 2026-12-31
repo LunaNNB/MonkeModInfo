@@ -127,7 +127,7 @@
     "author": "brady55435",
     "version": "2.2.10",
     "git_patch": "brady55435/MonkeOS",
-    "group": "Tweaks / Tools",
+    "group": "Core",
     "dependencies": [
       "GorillaLibrary"
     ],
