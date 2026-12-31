@@ -125,13 +125,13 @@
   {
     "name": "MonkeOS",
     "author": "brady55435",
-    "version": "2.2.10",
+    "version": "3.0.2",
     "git_patch": "brady55435/MonkeOS",
     "group": "Core",
     "dependencies": [
       "GorillaLibrary"
     ],
-    "download_url": "https://github.com/brady55435/MonkeOS/releases/download/latest/MonkeOS-v3.0.2.zip"
+    "download_url": "https://github.com/brady55435/MonkeOS/releases/download/v3.0.2/MonkeOS-v3.0.2.zip"
   },
   {
     "name": "Gorilla Hands",
